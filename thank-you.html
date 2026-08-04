@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Valmo Courier Franchise</title>
+    <meta name="description" content="Thank you for applying for a Valmo Courier Franchise. Our team will review your application details.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .thank-you-body {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #061124 100%);
+            color: var(--white);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .thank-you-header {
+            padding: 24px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .thank-you-content {
+            padding: 80px 24px;
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        .success-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: rgba(34, 197, 94, 0.15);
+            color: #22C55E;
+            font-size: 2.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px auto;
+            border: 2px solid rgba(34, 197, 94, 0.3);
+            box-shadow: 0 0 20px rgba(34, 197, 94, 0.2);
+            animation: pulse-green 2s infinite;
+        }
+        @keyframes pulse-green {
+            0% { transform: scale(1); box-shadow: 0 0 20px rgba(34, 197, 94, 0.2); }
+            50% { transform: scale(1.05); box-shadow: 0 0 30px rgba(34, 197, 94, 0.4); }
+            100% { transform: scale(1); box-shadow: 0 0 20px rgba(34, 197, 94, 0.2); }
+        }
+        .thank-you-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+        .thank-you-subtitle {
+            font-size: 1.15rem;
+            color: #94A3B8;
+            margin-bottom: 48px;
+            line-height: 1.6;
+        }
+        .steps-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 36px;
+            text-align: left;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+        .steps-card-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 12px;
+        }
+        .step-timeline-item {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 24px;
+        }
+        .step-timeline-item:last-child {
+            margin-bottom: 0;
+        }
+        .step-number-badge {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--accent-color);
+            color: var(--white);
+            font-size: 0.85rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+        }
+        .step-details h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 4px;
+        }
+        .step-details p {
+            font-size: 0.9rem;
+            color: #94A3B8;
+            line-height: 1.5;
+        }
+        .thank-you-footer {
+            padding: 24px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            font-size: 0.85rem;
+            color: #64748B;
+        }
+    </style>
+</head>
+<body class="thank-you-body">
+
+    <!-- Header -->
+    <header class="thank-you-header">
+        <div class="container" style="display: flex; justify-content: center;">
+            <div class="brand-horizontal">
+                <svg class="brand-logo valmo-logo" viewBox="0 0 100 24" width="90" height="22">
+                    <text x="0" y="18" font-family="'Poppins', sans-serif" font-weight="800" font-size="20" fill="#FFF">VALMO</text>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="thank-you-content">
+        <div class="success-circle">✓</div>
+        <h1 class="thank-you-title">Thank You for Your Interest!</h1>
+        <p class="thank-you-subtitle">Your enquiry application has been received successfully. Our franchise onboarding team will contact you shortly.</p>
+
+        <!-- Next Steps Card -->
+        <div class="steps-card">
+            <h3 class="steps-card-title">What Happens Next?</h3>
+            
+            <div class="step-timeline-item">
+                <div class="step-number-badge">1</div>
+                <div class="step-details">
+                    <h4>Application Received</h4>
+                    <p>We have registered your contact details, city preferences, and property status securely in our regional database.</p>
+                </div>
+            </div>
+
+            <div class="step-timeline-item">
+                <div class="step-number-badge">2</div>
+                <div class="step-details">
+                    <h4>Consultant Evaluation</h4>
+                    <p>A regional franchise consultant reviews the package delivery volumes, pin code eligibility, and space requirements for your city.</p>
+                </div>
+            </div>
+
+            <div class="step-timeline-item">
+                <div class="step-number-badge">3</div>
+                <div class="step-details">
+                    <h4>Vetting Call & Discussion</h4>
+                    <p>Eligible applicants are contacted via phone within 24 to 48 hours to discuss agreement details, lease validation, and operational training steps.</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html" class="btn btn-primary btn-lg" style="box-shadow: 0 4px 20px rgba(37,99,235,0.35);">Back to Homepage</a>
+    </main>
+
+    <!-- Footer -->
+    <footer class="thank-you-footer">
+        <div class="container">
+            <p>&copy; 2026 VALMO Franchise Information Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
